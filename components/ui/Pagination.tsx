@@ -36,7 +36,10 @@ export default function Pagination({
   }
 
   return (
-    <nav aria-label="Pagination" className="flex items-center justify-center gap-2 py-8">
+    <nav
+      aria-label="Pagination"
+      className="flex items-center justify-center gap-2 py-8"
+    >
       {currentPage > 1 && (
         <Link
           href={pageUrl(currentPage - 1)}
@@ -62,7 +65,7 @@ export default function Pagination({
           >
             {page}
           </Link>
-        )
+        ),
       )}
       {currentPage < maxPage && (
         <Link
